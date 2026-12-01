@@ -1,5 +1,285 @@
 [
   {
+    "title": "Türkiye soğuk ve yağışlı havanın etkisi altına girdi",
+    "url": "https://www.ensonhaber.com/turkiye-soguk-ve-yagisli-havanin-etkisi-altina-girdi-h1587147",
+    "body": "Soğuk ve yağışlı hava hafta boyunca etkisini sürdürecek. Ankara'da akşam saatlerinden itibaren hafif kar, İstanbul'da hafta boyunca sağanak, İzmir'de ise perşembe günü yağış görülecek.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0e2df1e5ba3269.jpg?w=1200&h=675",
+    "stamp": 1796091400,
+    "guid": "ac55a283037d4b17db610c64d11e23618fd7e349e8098e784da4faac8fb3f695"
+  },
+  {
+    "title": "Adana'da devrilen motosikletin sürücüsü öldü",
+    "url": "https://www.ensonhaber.com/adanada-devrilen-motosikletin-surucusu-oldu-h1587146",
+    "body": "Adana'da kontrolden çıkan motosikletin devrilmesi sonucu sürücü yaşamını yitirdi, 1 kişi ağır yaralandı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0e2c2f54947131.jpg?w=1200&h=675",
+    "stamp": 1796090951,
+    "guid": "2234899e48a1371b41b408d829f1e087b50c100c9883c6103ea1e6cd08f32c88"
+  },
+  {
+    "title": "Kars'ta taşımalı eğitime ara verildi",
+    "url": "https://www.ensonhaber.com/karsta-tasimali-egitime-ara-verildi-h1587145",
+    "body": "Kars'ta olumsuz hava koşulları nedeniyle taşımalı eğitim kapsamındaki okullarda eğitime 1 Aralık Salı günü ara verildiği açıklandı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0e2410ee6f6495.jpg?w=1200&h=675",
+    "stamp": 1796088873,
+    "guid": "55dcaa11053f4b3a26793e504e5301fbfa3a979012369238b17c1525cd0ccc0a"
+  },
+  {
+    "title": "İzmir'de ambulans şoförüne saldıran şüpheli tutuklandı",
+    "url": "https://www.ensonhaber.com/izmirde-ambulans-soforune-saldiran-supheli-tutuklandi-h1587144",
+    "body": "İzmir'de ambulans sürücüsünü darbeden şüpheli, çıkarıldığı mahkemede tutuklanarak cezaevine gönderildi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0e198c5665f427.jpg?w=1200&h=675",
+    "stamp": 1796086200,
+    "guid": "ae8c783f75dcd028c27fe840538421da71c7b86cdcf3e452da84a006defb2b76"
+  },
+  {
+    "title": "Çin'deki Amerikan şirketlerine artan risklere karşı uyarı",
+    "url": "https://www.ensonhaber.com/cindeki-amerikan-sirketlerine-artan-risklere-karsi-uyari-h1587143",
+    "body": "ABD yönetiminden Çin'in yeni düzenlemelerinin Amerikan şirketlerini hukuki ve operasyonel risklerle karşı karşıya bıraktığı uyarısı geldi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0e14685e5a3353.jpg?w=1200&h=675",
+    "stamp": 1796084959,
+    "guid": "ce077df3bc982b7f985c013eff08e6f677989e708c0340c327d34a6c1f1f77bd"
+  },
+  {
+    "title": "Kolombiya'da askeri üsse İHA saldırısı: 1 ölü 6 yaralı",
+    "url": "https://www.ensonhaber.com/kolombiyada-askeri-usse-iha-saldirisi-1-olu-6-yarali-h1587142",
+    "body": "Kolombiya'nın kuzeyindeki Bolivar yönetim bölgesinde askeri üsse insansız hava araçlarıyla düzenlenen saldırıda 1 asker yaşamını yitirdi, 6 asker yaralandı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0e099e058c9695.jpg?w=1200&h=675",
+    "stamp": 1796082251,
+    "guid": "58031e2db67a031cd31ff6e1418e8b4b2e703aadb9f8d9014d9462eabe42c6dd"
+  },
+  {
+    "title": "Los Angeles'ta şiddetli fırtına öncesi acil durum ilan edildi",
+    "url": "https://www.ensonhaber.com/los-angelesta-siddetli-firtina-oncesi-acil-durum-ilan-edildi-h1587141",
+    "body": "ABD'nin Los Angeles kentinde bu hafta bölgede etkili olması beklenen şiddetli fırtına öncesinde Belediye Başkanı Karen Bass, acil durum ilan etti.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0e05b0b25d5951.jpg?w=1200&h=675",
+    "stamp": 1796081180,
+    "guid": "d7094cda670d4527ece1176b6f26815af42639bbb0592d1daab2dcfb782596f9"
+  },
+  {
+    "title": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aştı",
+    "url": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asti-h1587140",
+    "body": "Benzin ve motorinden alınan özel tüketim vergisinde kademeli uygulamaya geçilmişti. Aralık ayına girilmesiyle benzine 4,15 lira, motorine 3,60 lira zam yapıldı. Mazot fiyatları bazı şehirlerde 90 liranın üzerine çıktı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0e0017ba969916.jpg?w=1200&h=675",
+    "stamp": 1796078779,
+    "guid": "151b055cabd2c148e509ab045703b42ae5a9795d1ff3f3b200d6d8db99d25097"
+  },
+  {
+    "title": "Milli Savunma Bakanı Güler, ABD'li mevkidaşı ile Pentagon'da görüştü",
+    "url": "https://www.ensonhaber.com/milli-savunma-bakani-guler-abdli-mevkidasi-ile-pentagonda-gorustu-h1587139",
+    "body": "ABD Savaş Bakanı Pete Hegseth ile Pentagon'da bir araya gelen Milli Savunma Bakanı Yaşar Güler, \"Türk-Amerikan savunma ilişkilerinde yeni bir sayfa açmak için tarihi bir fırsata sahibiz\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0df82fb5875767.jpg?w=1200&h=675",
+    "stamp": 1796077689,
+    "guid": "7e66e89a535a98edaa7f1cb7603753a979dad8f6ee0393d7a60bdebf9a4ba38e"
+  },
+  {
+    "title": "Türkiye kurucu üyeler arasında: 100 milyar euroluk savunma bankası kuruluyor",
+    "url": "https://www.ensonhaber.com/turkiye-kurucu-uyeler-arasinda-100-milyar-euroluk-savunma-bankasi-kuruluyor-h1587138",
+    "body": "Türkiye'nin de aralarında bulunduğu 9 ülke, savunma yatırımlarına uzun vadeli ve uygun koşullu finansman sağlayacak Savunma, Güvenlik ve Dayanıklılık Bankası'nın kuruluş anlaşmasına imza attı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0df5c821d25397.jpg?w=1200&h=675",
+    "stamp": 1796077020,
+    "guid": "8ce0d5a55858737751290d9adbbafacdfd8356a34e3e7f5b609a85e70904977f"
+  },
+  {
+    "title": "Yerli insansız helikopter tam donanımlı haliyle ilk otonom uçuşunu yaptı",
+    "url": "https://www.ensonhaber.com/yerli-insansiz-helikopter-tam-donanimli-haliyle-ilk-otonom-ucusunu-yapti-h1587137",
+    "body": "Türkiye'nin yerli ve milli imkanlarla geliştirilen ilk insansız helikopteri ALPİN 2, dış gövde kaplamaları takılı olarak ilk tam otonom uçuşunu gerçekleştirdi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0df2e0e4afb413.jpg?w=1200&h=675",
+    "stamp": 1796076314,
+    "guid": "b5f5c3dc9e29a5969a98ba1ef104bda9975680f6fb3ac8295d8b4afd396139e3"
+  },
+  {
+    "title": "Vincenzo Italiano: Ligde değişen bir şey yok",
+    "url": "https://www.ensonhaber.com/vincenzo-italiano-hatadan-sonra-olebilirdik-h1587126",
+    "body": "Beşiktaş Teknik Direktörü Vincenzo Italiano, derbinin ardından \"Galatasaray ile olan yarışa devam etmeliyiz. Puanlar paylaşıldı, ligde değişen bir şey yok\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ddb94746c5429.jpg?w=1200&h=675",
+    "stamp": 1796075619,
+    "guid": "b7f755cdee9a7ad17da153044f18b998dc0266e0284e11d0ce29edf8d190b754"
+  },
+  {
+    "title": "Galatasaray'dan Victor Osimhen açıklaması: Eski gücünde gelecek",
+    "url": "https://www.ensonhaber.com/galatasaraydan-victor-osimhen-aciklamasi-eski-gucunde-gelecek-h1587128",
+    "body": "Galatasaray'ın yardımcı antrenörü İrfan Saraloğlu, Beşiktaş derbisinin ardından Victor Osimhen hakkında \"Bir sorunu yok. Eski gücünde gelecek. Takıma katılacak\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0dded0624d3730.jpg?w=1200&h=675",
+    "stamp": 1796075422,
+    "guid": "f5929d5baecb120f86632aa0223e94fdc6315a37ec5b40f53efbdcdbc99073f3"
+  },
+  {
+    "title": "Uğurcan Çakır: Biraz kötüyüm",
+    "url": "https://www.ensonhaber.com/ugurcan-cakir-biraz-kotuyum-h1587130",
+    "body": "Galatasaray'ın başarılı file bekçisi Uğurcan Çakır, Beşiktaş derbisi sonrası iyi hissetmediğini söyledi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0de35c6df2a239.jpg?w=1200&h=675",
+    "stamp": 1796075415,
+    "guid": "fa5af1a95cff96ca7c295e74f5d883586e5805756600412200982cbb78b26f7b"
+  },
+  {
+    "title": "Derbiyi izlemeye gelen Beşiktaşlı taraftar hayatını kaybetti",
+    "url": "https://www.ensonhaber.com/derbiyi-izlemeye-gelen-besiktasli-taraftar-hayatini-kaybetti-h1587136",
+    "body": "Beşiktaş, Galatasaray derbisi için Tüpraş Stadyumu'na gelen bir taraftarın kalp krizi sonucu hayatını kaybettiğini açıkladı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0def68273d6328.jpg?w=1200&h=675",
+    "stamp": 1796075399,
+    "guid": "d23a4aa9da63e1aa337bf564762b6125450f7108e2be7dc6a9e37021c7e775be"
+  },
+  {
+    "title": "Emniyet harekete geçti! Derbide Ismail Jakobs'a tüküren taraftar tespit edildi",
+    "url": "https://www.ensonhaber.com/emniyet-harekete-gecti-derbide-ismail-jakobsa-tukuren-taraftar-tespit-edildi-h1587135",
+    "body": "Galatasaraylı futbolcu Ismail Jakobs'a tükürdüğü tespit edilen Beşiktaş taraftarına, İstanbul Spor Şube ekiplerince 6222 sayılı Kanun uyarınca işlem uygulandı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0deea13c315461.jpg?w=1200&h=675",
+    "stamp": 1796075208,
+    "guid": "6e6b85ad3aaab5d58925165d60fc4fcf3669fc9d77ce60dc2d130590b14bb719"
+  },
+  {
+    "title": "Aydın'da silahlı kavga: 4 yaralı",
+    "url": "https://www.ensonhaber.com/aydinda-silahli-kavga-4-yarali-h1587134",
+    "body": "Aydın'da yaşanan silahlı kavgada 4 kişi yaralandı. Olaya ilişkin 1 kişi gözaltına alındı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0dec1d68871817.jpg?w=1200&h=675",
+    "stamp": 1796074623,
+    "guid": "e0febb335a4494b7ebfada9a25aa86f032213ac7e5d3e957099f4b7d832de890"
+  },
+  {
+    "title": "Kredi kartı, nakit avans ve KMH faizleri düştü",
+    "url": "https://www.ensonhaber.com/kredi-karti-faizlerinde-yeni-donem-yarin-basliyor-h1586956",
+    "body": "Mevduat faizlerindeki düşüşün ardından kredi kartı, nakit avans ve Kredili Mevduat Hesabı (KMH) faiz oranlarında indirime gidildi. Referans oranındaki 17 baz puanlık düşüşle birlikte kredi kartı borçlarına uygulanacak azami faiz oranları yeniden düzenlendi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d47245859e849.jpg?w=1200&h=675",
+    "stamp": 1796074200,
+    "guid": "d84fefb0725730b82e774db98289320a0bbaf3bc9c66eb9b06ff680378609f1c"
+  },
+  {
+    "title": "Mersin'de binadaki iskelede mahsur kalan 4 işçi kurtarıldı",
+    "url": "https://www.ensonhaber.com/mersinde-binadaki-iskelede-mahsur-kalan-4-isci-kurtarildi-h1587133",
+    "body": "Mersin'de dış cephesi boyanan binanın 7. katındaki iskelede mahsur kalan 4 işçi, itfaiye ekiplerince kurtarıldı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0de6e69d737622.jpg?w=1200&h=675",
+    "stamp": 1796073220,
+    "guid": "fe342c5c2e74ff5cbf92409a737d4ad74b1e5d857b54aa2009b9cc721a230312"
+  },
+  {
+    "title": "Salih Özcan: Üzgün ayrılıyoruz",
+    "url": "https://www.ensonhaber.com/salih-ozcan-uzgun-ayriliyoruz-h1587132",
+    "body": "Beşiktaş'ın milli futbolcusu Salih Özcan, \"Üzgünüz. Çok hak ettik. İkinci yarı çok pozisyon kaçırdık. Üzgün ayrılıyoruz bu maçtan\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0de4395a7f3298.jpg?w=1200&h=675",
+    "stamp": 1796072558,
+    "guid": "62c468b4339a8550e4308d9b435b6ba7f8698406655bb31a6196e901340f5a32"
+  },
+  {
+    "title": "Antalya'da boşanma aşamasında olduğu karısını bıçaklayan şahıs tutuklandı",
+    "url": "https://www.ensonhaber.com/antalyada-bosanma-asamasinda-oldugu-karisini-bicaklayan-sahis-tutuklandi-h1587131",
+    "body": "Antalya'da boşanma aşamasında olduğu 3 çocuğunun annesini bıçaklayarak ağır yaralayan şahıs tutuklanarak cezaevine gönderildi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/12/01/6b0de435ea2b0264.jpg?w=1200&h=675",
+    "stamp": 1796072532,
+    "guid": "99caa19761ca81798b630269b4bf75dd8d2c9485c520520e26800f781fdeb15c"
+  },
+  {
+    "title": "Gökçeada ve Bozcaada feribot seferlerine fırtına engeli",
+    "url": "https://www.ensonhaber.com/gokceada-ve-bozcaada-feribot-seferlerine-firtina-engeli-35655-h1587129",
+    "body": "Çanakkale'de yarın etkili olması beklenen fırtına nedeniyle Kabatepe-Gökçeada ve Geyikli-Bozcaada hatlarında planlanan karşılıklı feribot seferleri iptal edildi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0de0fd847a3793.jpg?w=1200&h=675",
+    "stamp": 1796071782,
+    "guid": "88cf8f9ad3f26dcf9351e859988822058e99b326dff4da977de4417e8102474d"
+  },
+  {
+    "title": "İstanbul Fatih'te yıkımı süren binada ceset bulundu",
+    "url": "https://www.ensonhaber.com/istanbul-fatihte-yikimi-suren-binada-ceset-bulundu-h1587127",
+    "body": "İstanbul Fatih'te kentsel dönüşüm kapsamında yıkım çalışmaları devam eden binada erkek cesedi bulundu.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ddf278d4ff103.jpg?w=1200&h=675",
+    "stamp": 1796071526,
+    "guid": "515427e318139a2ac8a0b11d9edb0a3d6db67dfe1eb3ddf8ab84d569f96fcfbc"
+  },
+  {
+    "title": "Dusan Vlahovic: Gollerim 3 puanı getirsin istiyorum",
+    "url": "https://www.ensonhaber.com/dusan-vlahovic-gollerim-3-puani-getirsin-istiyorum-h1587125",
+    "body": "Beşiktaş'ın golcü futbolcusu Dusan Vlahovic, Galatasaray derbisinin ardından \"Bugün 3 puan alamadık. Gollerim 3 puanı getirsin istiyorum. Bugün golümün çok önemli olmasını isterdim ama maalesef değil\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ddda660074577.jpg?w=1200&h=675",
+    "stamp": 1796070872,
+    "guid": "695c3dd1390bff73ab696e1d44752908cc870d7e697de1992ddfaa766d2fe9a4"
+  },
+  {
+    "title": "Barış Alper Yılmaz: Hedefimiz hep şampiyonluk",
+    "url": "https://www.ensonhaber.com/baris-alper-yilmaz-hedefimiz-hep-sampiyonluk-h1587124",
+    "body": "Galatasaray'ın milli futbolcusu Barış Alper Yılmaz, Beşiktaş derbisinin ardından \"Galatasaray'ın hangi kulvarda olursa olsun hedefleri hep şampiyonluk. Biz elimizden geldiğince taraftarlarımızla beraber rakip kim olursa olsun kazanmak istiyoruz\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ddcdc79ca5637.jpg?w=1200&h=675",
+    "stamp": 1796070676,
+    "guid": "c76f56de495abdaa8f47fcdac12ff3e2d73118a5a233cf000e2697ea6abeade7"
+  },
+  {
+    "title": "Davinson Sanchez: Puan için mutluyuz",
+    "url": "https://www.ensonhaber.com/davinson-sanchez-puan-icin-mutluyuz-h1587123",
+    "body": "Galatasaray'ın savunma oyuncusu Davinson Sanchez, Beşiktaş derbisinin ardından \"Puan için mutluyuz. Pozitif tarafından bakmak lazım. Bu saha çok enerjik\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ddc27942db838.jpg?w=1200&h=675",
+    "stamp": 1796070477,
+    "guid": "186d1029fcc364e3491f22d9393b33fad58f5a3de37b86b0ab90ea34cbc60bfc"
+  },
+  {
+    "title": "Yunus Akgün: Lider geldik, lider dönüyoruz",
+    "url": "https://www.ensonhaber.com/yunus-akgun-lider-geldik-lider-donuyoruz-h1587122",
+    "body": "Galatasaray'ın milli futbolcusu Yunus Akgün, Beşiktaş derbisinin ardından \"Buraya lider geldik, lider dönüyoruz. Beşiktaş deplasmanında kaybetmemek de önemli\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ddb6977cb0395.jpg?w=1200&h=675",
+    "stamp": 1796070253,
+    "guid": "736ba74c2fb5931b07ac3e258e03e912c8a2fc02e99ba28d7faa04269c347287"
+  },
+  {
+    "title": "Siirt'te otomobil devrildi: 3 polis yaralandı",
+    "url": "https://www.ensonhaber.com/siirtte-otomobil-devrildi-3-polis-yaralandi-h1587121",
+    "body": "Siirt'te ihbara gitmek üzere yola çıkan sivil polis aracının devrilmesi sonucu 3 polis memuru yaralandı.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ddafa6417d572.jpg?w=1200&h=675",
+    "stamp": 1796070160,
+    "guid": "ba7f043acf979f6baa0aeddc7bd996ce47882c131d96e52a15bb0f60798433ad"
+  },
+  {
+    "title": "Emirhan Topçu: Maçın hakkı bizimdi",
+    "url": "https://www.ensonhaber.com/emirhan-topcu-macin-hakki-bizimdi-h1587120",
+    "body": "Beşiktaş'ın savunma oyuncusu Emirhan Topçu, Galatasaray derbisinin ardından \"Maçın hakkı bizimdi. Önemli bir 3 puanı kaçırdık. Bu oyuna 1 puan yetmedi bize\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ddac573880228.jpg?w=1200&h=675",
+    "stamp": 1796070125,
+    "guid": "e0aaddb59a64dc71400de19c7cfdbb3626c257e111cbfb6611e1f2eb154a9d03"
+  },
+  {
+    "title": "13. hafta sona erdi: Süper Lig'de görünüm",
+    "url": "https://www.ensonhaber.com/13-hafta-sona-erdi-super-ligde-gorunum-h1587119",
+    "body": "Ligde 13. hafta tamamlandı. Derbide Beşiktaş ile deplasmanda berabere kalan Galatasaray, puanını 32'ye yükseltti ve liderliğini korudu.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0dd8f373376715.jpg?w=1200&h=675",
+    "stamp": 1796069756,
+    "guid": "d92fc9493cd9c1d1c95ef576619f263738bde5f28139cda8b31ca13a5783f7e6"
+  },
+  {
+    "title": "İstanbul'da 3 çocuğun şüpheli ölümüne ilişkin 1 kişi tutuklandı",
+    "url": "https://www.ensonhaber.com/istanbulda-3-cocugun-supheli-olumune-iliskin-1-kisi-tutuklandi-h1587118",
+    "body": "Kağıthane'de aynı aileye mensup 3 çocuğun şüpheli ölümüne ilişkin yeniden başlatılan soruşturmada tutuklanan Ayşe Akyol'un emniyette verdiği ifade ortaya çıktı. Akyol, çocukların ölümleriyle ilgisinin olmadığını savunarak olayların cinler tarafından gerçekleştirildiğini öne sürdü.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0dd7e209f30992.jpg?w=1200&h=675",
+    "stamp": 1796069428,
+    "guid": "47d16a35269b282ada255f4ddace48aeb32459c140211fb0fe30c5a1810a25c2"
+  },
+  {
+    "title": "Diyarbakır'da panelvanın çarptığı inek telef oldu",
+    "url": "https://www.ensonhaber.com/diyarbakirda-panelvanin-carptigi-inek-telef-oldu-h1587117",
+    "body": "Diyarbakır'da yola çıkan başıboş inek, panelvanın çarpması sonucu telef oldu.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0dd6c2d1110296.jpg?w=1200&h=675",
+    "stamp": 1796069181,
+    "guid": "b66fcfb6d29320042666c83b7e3e479efcd77174d31a75e7cb851b94703ca353"
+  },
+  {
+    "title": "Stanimir Stoilov: İlk golü atanın kazanacağı bir maçtı",
+    "url": "https://www.ensonhaber.com/stanimir-stoilov-ilk-golu-atanin-kazanacagi-bir-macti-h1587108",
+    "body": "Göztepe Teknik Direktörü Stanimir Stoilov, Trabzonspor maçının ardından \"Maçın gidişatı, ilk golü atanın kazanacağını gösteriyordu. Trabzonspor golü buldu ve kazandı\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0dc7360031d814.jpg?w=1200&h=675",
+    "stamp": 1796068961,
+    "guid": "af22a20755677e125042cd6ca732d47753c28f4e2af3b9dcef49065e164ceb1b"
+  },
+  {
+    "title": "Thomas Reis: Hücumda kalitemizi biliyoruz",
+    "url": "https://www.ensonhaber.com/thomas-reis-hucumda-kalitemizi-biliyoruz-h1587109",
+    "body": "Trabzonspor Teknik Direktörü Thomas Reis, Göztepe maçının ardından \"Hücumda kalitemizi biliyoruz. Bazen iyi savunursanız bir gol de yeterli olabilir\" dedi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0dc7b8af295193.jpg?w=1200&h=675",
+    "stamp": 1796068864,
+    "guid": "21662eb5e289ba43f37c8c61c2bccb9c14efe4c02ec6d0ea040b14196eda1b90"
+  },
+  {
+    "title": "Kırklareli'nde 3 ilçede kar tatili",
+    "url": "https://www.ensonhaber.com/kirklarelinde-3-ilcede-kar-tatili-h1587116",
+    "body": "Yoğun kar yağışı ve buzlanma riskine karşı önlem alan Kırklareli Valiliği, Demirköy, Kofçaz ve Vize ilçelerinde tüm eğitim kurumlarında eğitime 1 Aralık Salı günü ara verildiği bildirildi.",
+    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0dd4184b89d777.jpg?w=1200&h=675",
+    "stamp": 1796068849,
+    "guid": "6a2d4475c21a6d7f28f1e17ee0a3a643af0f35861c195614f9bace25503b25ee"
+  },
+  {
     "title": "Arnavutköy Belediyesi’nden öğrencilere 90 Milyon TL’lik burs desteği",
     "url": "https://www.ensonhaber.com/arnavutkoy-belediyesinden-ogrencilere-90-milyon-tllik-burs-destegi-h1587011",
     "body": "Eğitimde fırsat eşitliğini güçlendirmek ve ailelerin eğitim masraflarına katkı sağlamak amacıyla desteklerini sürdüren Arnavutköy Belediyesi, 2026-2027 eğitim-öğretim yılında yaklaşık 15 bin öğrenciye toplam 90 milyon TL’lik eğitim desteği sağladı.",
@@ -198,285 +478,5 @@
     "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d5eb4c5b47764.jpg?w=1200&h=675",
     "stamp": 1796038358,
     "guid": "dd07627ed5d85335dcc3b0beb009c367200ccf5e67d25c4ba55efbdc5bff42d5"
-  },
-  {
-    "title": "Aziz Yıldırım: Sezon sonunda çocuklar mutlu olacak",
-    "url": "https://www.ensonhaber.com/aziz-yildirim-sezon-sonunda-cocuklar-mutlu-olacak-h1586986",
-    "body": "Fenerbahçe Kulübü Başkanı Aziz Yıldırım, kulübün dernekleriyle gerçekleştirdiği toplantıda \"Fenerbahçe'ye sahip çıkın\" mesajı verdi. Yıldırım \"Sezon sonunda çocuklar mutlu olacak\" söylemini yineledi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d5e1a7c17f496.jpg?w=1200&h=675",
-    "stamp": 1796038206,
-    "guid": "d6bd0ec4e0a1eed8dccea310356f60850c9c8291ed3b2fdb8052a0aa1e19f603"
-  },
-  {
-    "title": "Kırmızı bültenle ve ulusal seviyede aranan 8 suçlu Türkiye'ye getirildi",
-    "url": "https://www.ensonhaber.com/kirmizi-bultenle-aranan-6-suclu-dahil-8-kisi-gurcistandan-iade-edildi-h1586979",
-    "body": "İçişleri Bakanlığı, kırmızı bültenle aranan 6, ulusal seviyede aranan 2 olmak üzere toplam 8 kişinin, bugün Gürcistan'dan Türkiye'ye toplu olarak iade edildiğini duyurdu.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d5d0dd9e48663.jpg?w=1200&h=675",
-    "stamp": 1796037909,
-    "guid": "148d4464576d7bcfa697cdd9c85106de987c00cee9a597479f3808d5902791eb"
-  },
-  {
-    "title": "Pedro Sanchez, Sosyalist İşçi Partisi liderliğinden istifa etti",
-    "url": "https://www.ensonhaber.com/pedro-sanchez-isci-partisi-uyeliginden-istifa-etti-h1586975",
-    "body": "İspanya'da 8 yıllık sol iktidarın sona erdiği erken genel seçimlerde yenilgiyi kabul eden Başbakan Pedro Sanchez, İspanya Sosyalist İşçi Partisi liderliğinden istifa etti. Partiyi kongre sürecine kadar geçici bir yönetim kurulu idare edecek.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d563b1494b342.jpg?w=1200&h=675",
-    "stamp": 1796037847,
-    "guid": "eb70913bd4ad12770044a93ef78722988b8006e37c6a6ef2665601455d8e7cc8"
-  },
-  {
-    "title": "Kütahya'da kaçak kazı yapan 11 şüpheli yakalandı",
-    "url": "https://www.ensonhaber.com/kutahyada-kacak-kazi-yapan-11-supheli-yakalandi-h1586985",
-    "body": "Gediz ilçesinde izinsiz kazı yapan 11 şüpheli gözaltına alındı. Alanda yapılan aramalarda jeneratör, elektrikli delici alet ve 26 muhtelif kazı malzemesi ele geçirildi. 11 şüphelinin jandarmadaki işlemleri sürüyor.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d5a196832a420.jpg?w=1200&h=675",
-    "stamp": 1796037595,
-    "guid": "183e7ca808200e061847685c05eb39a3ffd328298804b03def75e22081af464c"
-  },
-  {
-    "title": "Trump: Yeni hükümet kurulmadan İsrail, İran'a saldırı başlatmamalı",
-    "url": "https://www.ensonhaber.com/trump-yeni-hukumet-kurulmadan-israil-irana-saldiri-baslatmamali-h1586984",
-    "body": "ABD Başkanı Donald Trump, İran'a yeni bir saldırı konusunda Netanyahu'ya yeşil ışık yakmadığını söylerken yeni hükümet kurulmadan bunun düşünülmemesi gerektiğini ifade etti.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d5b891502e328.jpg?w=1200&h=675",
-    "stamp": 1796037548,
-    "guid": "a98cac9832dbc1cf9b34549c22ecadf530b5e2d5388f35948fd6e6b59a6c8f85"
-  },
-  {
-    "title": "Nevşehir'de sobadan sızan gazdan zehirlendiler: 1 kişi öldü, 3 kişi hastaneye kaldırıldı",
-    "url": "https://www.ensonhaber.com/nevsehirde-sobadan-sizan-gazdan-zehirlendiler-1-kisi-oldu-3-kisi-hastaneye-kaldirildi-h1586983",
-    "body": "Acıgöl ilçesinde, sobadan sızan karbonmonoksit gazından zehirlenen 13 yaşındaki Fatih Özdemir hayatını kaybetti. Aynı aileden 2 kardeş ile dedeleri hastaneye kaldırıldı. Tedavi altındaki 2 çocuğun hayati tehlikesinin bulunduğu öğrenildi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d58b73d6c1415.jpg?w=1200&h=675",
-    "stamp": 1796036850,
-    "guid": "9c75e9116895539bbc717a4d6e57eb26cb5294f1838ac91815f1fc3dafb537f5"
-  },
-  {
-    "title": "Tunceli'de 21 köy yolu ulaşıma kapandı",
-    "url": "https://www.ensonhaber.com/tuncelide-21-koy-yolu-ulasima-kapandi-h1586982",
-    "body": "Tunceli'de yoğun kar yağışı nedeniyle ulaşıma kapanan 21 köy yolunun açılması için çalışma yürütülüyor.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d5887ce4fc305.jpg?w=1200&h=675",
-    "stamp": 1796036790,
-    "guid": "ea79c39a24f15ed12457e6bae05b7bea1ecab84e12505c698c7848827d45b030"
-  },
-  {
-    "title": "Kassoum Ouattara'nın hareketi yayılmaya başladı...",
-    "url": "https://www.ensonhaber.com/kassoum-ouattaranin-hareketi-yayilmaya-basladi-h1586981",
-    "body": "Beşiktaşlı Kassoum Ouattara’nın maç sırasında sergilediği sembolik hareket, diğer kulüplerimizde karşılık bulmaya başladı. Elazığspor ve Adana Demirsporlu futbolcular, atılan golden sonra Ouattara'nın hareketiyle Filistin'e selam yolladı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d57e3c9862148.jpg?w=1200&h=675",
-    "stamp": 1796036703,
-    "guid": "70ab7aa19cb1e2f2a276bffe4314f0046fca15937abe6c4fa16ac263706536df"
-  },
-  {
-    "title": "Samsun'da trafikte çıkan tartışmada iki sürücü yaralandı",
-    "url": "https://www.ensonhaber.com/samsunda-trafikte-cikan-tartismada-iki-surucu-yaralandi-h1586980",
-    "body": "İlkadım ilçesinde kurye ile panelvan minibüs sürücüsü arasında çıkan tartışma çıktı. Kısa sürede büyüyen tartışmada taraflar birbirine fiziksel müdahalede bulunurken olayda her iki sürücü de darp sonucu yaralanarak hastaneye kaldırıldı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d578397354243.jpg?w=1200&h=675",
-    "stamp": 1796036553,
-    "guid": "a106b7094e2e81f238f61c069ac611f7803510bccd91bf37c4ff194f1a373d89"
-  },
-  {
-    "title": "Esnaf vergi yapılandırmasından memnun",
-    "url": "https://www.ensonhaber.com/esnaf-vergi-yapilandirmasindan-memnun-h1586978",
-    "body": "TBBF Başkanı Palandöken, kamu alacaklarının yapılandırılmasını içeren kanun taslağını değerlendirerek \"Esnafımız için önemli bir kolaylık. Yıllık tecil faizinin yüzde 18'e indirilmesi esnafımız için fırsat\" dedi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0d568aa283b578.jpg?w=1200&h=675",
-    "stamp": 1796036259,
-    "guid": "332082ca2447e942e03be0e4b70d5c903ac6f39a8ec8eb10f5b70fd2d36cd236"
-  },
-  {
-    "title": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aşacak",
-    "url": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asacak-h1586820",
-    "body": "Benzin ve motorinden alınan özel tüketim vergisinde kademeli uygulamaya geçilmişti. Aralık ayına girilmesiyle benzine 4,15 lira, motorine 3,60 lira zam yapılacak. Mazot fiyatları bazı şehirlerde 90 liranın üzerine çıkacak.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ce06705fc1411.jpg?w=1200&h=675",
-    "stamp": 1796006092,
-    "guid": "dfe130029567d55d99323ac0321f0a6b0a3f95ab2ceab02902da09e947c1d044"
-  },
-  {
-    "title": "Sinop'ta toprak kayması: 5 katlı apartman boşaltıldı",
-    "url": "https://www.ensonhaber.com/sinopta-toprak-kaymasi-5-katli-apartman-bosaltildi-h1586819",
-    "body": "Sinop'ta meydana gelen toprak kayması nedeniyle 5 katlı apartman tedbiren tahliye edildi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0cdd5712db1448.jpg?w=1200&h=675",
-    "stamp": 1796005248,
-    "guid": "065335e6f1086c9a718c12acaa0402d1969e0ed5e790f8254d9b9ced19c7de81"
-  },
-  {
-    "title": "İzmir'de damadını av tüfeğiyle öldüren şahıs yakalandı",
-    "url": "https://www.ensonhaber.com/izmirde-damadini-av-tufegiyle-olduren-sahis-yakalandi-h1586818",
-    "body": "İzmir'de tartıştığı damadını av tüfeğiyle vurarak öldüren şahıs, jandarma ekiplerince yakalanarak gözaltına alındı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0cd41c1e145311.jpg?w=1200&h=675",
-    "stamp": 1796002864,
-    "guid": "24295354babb95e99084efe4387f129d7b2e600aa2bd92c2d8153d8a9674407e"
-  },
-  {
-    "title": "İzmir'de ambulans şoförüne saldıran şüpheli yakalandı",
-    "url": "https://www.ensonhaber.com/izmirde-ambulans-soforune-saldiran-supheli-yakalandi-h1586817",
-    "body": "İzmir'de ambulans sürücüsünü darbeden şüpheli, polis ekiplerince yakalanarak gözaltına alındı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ccd4459410493.jpg?w=1200&h=675",
-    "stamp": 1796001121,
-    "guid": "7f9a23454d47d2a9c3285ea8d9542c7cc15f4326d9d82ee861937c55d043c19e"
-  },
-  {
-    "title": "Tekirdağ'da ehliyetsiz sürücünün kullandığı otomobil göle uçtu: 2 yaralı",
-    "url": "https://www.ensonhaber.com/tekirdagda-ehliyetsiz-surucunun-kullandigi-otomobil-gole-uctu-2-yarali-h1586816",
-    "body": "Tekirdağ'da göle düşen otomobildeki 2 kişi yaralandı. Ehliyetsiz araç kullandığı belirlenen sürücü ile otomobil sahibine 40'ar bin lira olmak üzere toplamda 80 bin lira ceza uygulandı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0cc35f1a5de515.jpg?w=1200&h=675",
-    "stamp": 1795998624,
-    "guid": "230e5aa353f2b02df341bc858f08a66070d53aac3a36436c69add9ea8ff9eca7"
-  },
-  {
-    "title": "Samsun'da motosiklet kazasında 2 çocuk öldü",
-    "url": "https://www.ensonhaber.com/samsunda-motosiklet-kazasinda-2-cocuk-oldu-h1586815",
-    "body": "Samsun'da meydana gelen motosiklet kazasında 16 yaşlarındaki 2 çocuk yaşamını yitirdi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0cbfe102e09983.jpg?w=1200&h=675",
-    "stamp": 1795997723,
-    "guid": "1e67294f3cb367172aa2189ae0536a0880626d6ddfe52add1ca0ff13dbdd6952"
-  },
-  {
-    "title": "Libya'dan AP'nin Türkiye-Libya deniz yetki anlaşmasına ilişkin kararına tepki",
-    "url": "https://www.ensonhaber.com/libyadan-apnin-turkiye-libya-deniz-yetki-anlasmasina-iliskin-kararina-tepki-h1586814",
-    "body": "Libya Ulusal Birlik Hükümeti, Türkiye ile Libya arasında imzalanan deniz yetki alanlarının sınırlandırılmasına ilişkin mutabakat muhtırası hakkında Avrupa Parlamentosu'nda kabul edilen karara tepki gösterdi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0cbeb3be1f3616.jpg?w=1200&h=675",
-    "stamp": 1795997445,
-    "guid": "75e592aa8b1e6e3c6e9a0d06a47b315e2ab5c6db692078308af598b81307fd2c"
-  },
-  {
-    "title": "İsrail basını: Barış Kurulu, Gazze'den çekilebilir",
-    "url": "https://www.ensonhaber.com/israil-basini-baris-kurulu-gazzeden-cekilebilir-h1586813",
-    "body": "Gazze'deki geçiş dönemi yönetim yapılarından Barış Kurulu'nun İsrail'in ABD Başkanı Donald Trump'ın planının uygulanmasında ilerleme kaydedilmesine izin vermemesi halinde görev yetkisini bırakabileceği öne sürüldü.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0cbbda50492957.jpg?w=1200&h=675",
-    "stamp": 1795996714,
-    "guid": "16e8d0cd91a95ac338e50a1a48b855a86205c90fdcd70c87855bcd673a6285fb"
-  },
-  {
-    "title": "Gaziantep'te tırla çarpışan otomobilin sürücüsü yaşamını yitirdi",
-    "url": "https://www.ensonhaber.com/gaziantepte-tirla-carpisan-otomobilin-surucusu-yasamini-yitirdi-h1586812",
-    "body": "Gaziantep'te tırla çarpışan otomobilin 18 yaşındaki sürücüsü hayatını kaybetti, 4 kişi yaralandı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0cb71c3628a655.jpg?w=1200&h=675",
-    "stamp": 1795995438,
-    "guid": "9da0d3ab52a87d1e81d83ac07bd9090bb0f40eeea1c1fcccf839c56b7d3ad987"
-  },
-  {
-    "title": "Tokat'ta devrilen traktörün altında kalan sürücü öldü",
-    "url": "https://www.ensonhaber.com/tokatta-devrilen-traktorun-altinda-kalan-surucu-oldu-h1586811",
-    "body": "Tokat'ta tarlasını sürdüğü sırada traktörün devrilmesi sonucu altında kalan 60 yaşındaki sürücü yaşamını yitirdi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0cb28414c49599.jpg?w=1200&h=675",
-    "stamp": 1795994325,
-    "guid": "4c279abcafa26ab1eed6e3389bc107c8c30764e747d3cb11ceb91ff3b44d1e39"
-  },
-  {
-    "title": "Fransız futbolcu Kingsley Coman, Müslüman oldu",
-    "url": "https://www.ensonhaber.com/fransiz-futbolcu-kingsley-coman-musluman-oldu-h1586810",
-    "body": "Suudi Arabistan takımlarından Al-Nassr'da forma giyen Fransız kanat oyuncusu Kingsley Coman, kelimeişehadet getirerek Müslüman oldu.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0ca6cf3e546577.jpg?w=1200&h=675",
-    "stamp": 1795991658,
-    "guid": "2867b5281ede5a3cec2ab2f759cb4273e89beb92e37eb4e92a726491f7f04948"
-  },
-  {
-    "title": "Kırklareli Kofçaz'da eğitime bir gün ara verildi",
-    "url": "https://www.ensonhaber.com/kirklareli-kofcazda-egitime-bir-gun-ara-verildi-h1586809",
-    "body": "Kırklareli'nin Kofçaz ilçesinde yoğun kar yağışı nedeniyle eğitime 30 Kasım'da ara verildiği açıklandı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0c9ed89ff50233.jpg?w=1200&h=675",
-    "stamp": 1795989332,
-    "guid": "a19a34f5912311bdb283cf176502b1247f4ee74f0d536057188ffe59246bf4e3"
-  },
-  {
-    "title": "Sakarya'da silahlı ve bıçaklı kavgada 8 kişi yaralandı",
-    "url": "https://www.ensonhaber.com/sakaryada-silahli-ve-bicakli-kavgada-8-kisi-yaralandi-h1586808",
-    "body": "Sakarya'da silahlı ve bıçaklı kavgada yaralanan 8 kişi hastaneye kaldırıldı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0c9c0175f30184.jpg?w=1200&h=675",
-    "stamp": 1795988501,
-    "guid": "8cec626e8fe6f3182aca3d01089091abe466317f64e31961f110857f0577ed11"
-  },
-  {
-    "title": "Samsun'da otomobiller kafa kafaya çarpıştı: 1 ölü 6 yaralı",
-    "url": "https://www.ensonhaber.com/samsunda-otomobiller-kafa-kafaya-carpisti-1-olu-6-yarali-h1586807",
-    "body": "Samsun'da otomobillerin kafa kafaya çarpıştığı kazada 1 kişi yaşamını yitirdi, 6 kişi yaralandı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0c968ee900c702.jpg?w=1200&h=675",
-    "stamp": 1795987341,
-    "guid": "ce9456ad3f6a345d67bf72e938e9309e7b2a58a1f63f29b56f535e15c9b57f69"
-  },
-  {
-    "title": "İspanya'da genel seçimlerde ilk sonuçlara göre Pedro Sanchez geride",
-    "url": "https://www.ensonhaber.com/ispanyada-genel-secimlerde-ilk-sonuclara-gore-pedro-sanchez-geride-h1586806",
-    "body": "İspanya'da 29 Kasım'da yapılan erken genel seçimlerde oy sayımının ilk sonuçları, ana muhalefetteki sağ görüşlü Halk Partisi'nin yarışı önde götürdüğünü gösteriyor. Sonuçlar bu şekilde tamamlanırsa, Başbakan Pedro Sanchez iktidarı devredecek.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0c94ed62bb6329.jpg?w=1200&h=675",
-    "stamp": 1795986705,
-    "guid": "be5b7c294e3a8fed8a7d735426d47c477b3aaea70fe7799d3fe669f7c3865b9a"
-  },
-  {
-    "title": "Emre Belözoğlu: Bu ligde kazanmak kolay değil",
-    "url": "https://www.ensonhaber.com/emre-belozoglu-bu-ligde-kazanmak-kolay-degil-h1586794",
-    "body": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, Erzurumspor FK maçının ardından \"Böyle karşıt planları yüksek bir maçta kazanmak önemli. Üç gün önce bir maç oynadık. Her takımın planı var, bu ligde kazanmak kolay değil\" dedi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c6ff0d62c1934.jpg?w=1200&h=675",
-    "stamp": 1795986493,
-    "guid": "a56abe1e1a2f6d4d7f1873f32e88cbe13ef05891cfe45c555222b71b85f808b1"
-  },
-  {
-    "title": "Pakistan'da silahlı saldırganlar 11 madenciyi öldürdü",
-    "url": "https://www.ensonhaber.com/pakistanda-silahli-saldirganlar-11-madenciyi-oldurdu-h1586805",
-    "body": "Pakistan'ın Afganistan'a sınırı bulunan Belucistan eyaletinde militanların kömür madeni işçilerini taşıyan araca saldırısı sonucu 11 işçi hayatını kaybetti.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/30/6b0c9387e7542331.jpg?w=1200&h=675",
-    "stamp": 1795986457,
-    "guid": "a7299775c3c929ac3565affbe374cc5e8cfa7df5f23e46340e5faa11088eb9f6"
-  },
-  {
-    "title": "Eisenkot-Netanyahu görüşmesinden sonuç çıkmadı",
-    "url": "https://www.ensonhaber.com/eisenkot-netanyahu-gorusmesinden-sonuc-cikmadi-h1586796",
-    "body": "İsrail’de hükümeti kurmakla görevlendirilen Gadi Eisenkot ile Başbakan Binyamin Netanyahu arasında ulusal birlik hükümeti ve dönüşümlü başbakanlık konularında yapılan görüşmeden sonuç çıkmadı. Tarafların yeni bir görüşme planlamadığı bildirildi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c73226bfe8981.jpg?w=1200&h=675",
-    "stamp": 1795986418,
-    "guid": "5f3b60d155c4cc8c9ac6a7450c8ae69002df5dcdfbe9ae4e5435e1bf64efcafd"
-  },
-  {
-    "title": "Antalya'da Alzheimer hastası kadın yangında hayatını kaybetti",
-    "url": "https://www.ensonhaber.com/antalyada-alzheimer-hastasi-kadin-yanginda-hayatini-kaybetti-h1586804",
-    "body": "Antalya'da evde çıkan yangında yatalak ve Alzheimer olduğu öğrenilen 66 yaşındaki kadın yaşamını yitirdi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c8e9c892cb678.jpg?w=1200&h=675",
-    "stamp": 1795985246,
-    "guid": "6ce9208c2666830bb0aaf8db6bb58e9a2d6706cbcd8688c5e3540453be483f85"
-  },
-  {
-    "title": "Uşak'ta gölete düşen paramotorun pilotu yaralandı",
-    "url": "https://www.ensonhaber.com/usakta-golete-dusen-paramotorun-pilotu-yaralandi-h1586803",
-    "body": "Uşak'ta paramotorla uçuş yaptığı sırada gölete düşen Türkiye Hava Sporları Federasyonu Paramotor Eğitim Kurulu ve Uşak Sportif Havacılık Kulübü Başkanı Salim Gören yaralandı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c8ae60abc4482.jpg?w=1200&h=675",
-    "stamp": 1795984138,
-    "guid": "b4feaaaedb384fcd66a01054b852caa166339d2e7b92a8d248072f2f5de9b1fa"
-  },
-  {
-    "title": "Milyoner'de duygulandıran 15 Temmuz kahramanı Ömer Halisdemir sorusu",
-    "url": "https://www.ensonhaber.com/milyonerde-duygulandiran-15-temmuz-kahramani-omer-halisdemir-sorusu-h1586790",
-    "body": "Kim Milyoner Olmak İster'de yarışmacının 300 bin lira değerindeki \"15 Temmuz kahramanı Ömer Halisdemir\" sorusunu yanıtlamayı reddetmesi, stüdyoda duygusal anlar yaşattı.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c6d6a1b512427.jpg?w=1200&h=675",
-    "stamp": 1795983408,
-    "guid": "92ee16f47af4bfb5dbaae2df635cb4da70107f0413e5f9e43746dfaf083cb1b5"
-  },
-  {
-    "title": "Denizli'de otomobillerin çarpıştığı kaza kameraya yansıdı",
-    "url": "https://www.ensonhaber.com/denizlide-otomobillerin-carpistigi-kaza-kameraya-yansidi-h1586802",
-    "body": "Denizli'de aynı yönde seyir halindeki otomobillerin emniyet şeridinde çarpıştığı kaza, başka bir aracın kamerasınca kaydedildi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c85d4af007219.jpg?w=1200&h=675",
-    "stamp": 1795982955,
-    "guid": "a8fc6174ebe029b77b7493e407ea59286603b9dd3f0d727c5fa1ba4093f2a9f1"
-  },
-  {
-    "title": "Hidayet Türkoğlu'ndan İzlanda maçı değerlendirmesi",
-    "url": "https://www.ensonhaber.com/hidayet-turkoglundan-izlanda-maci-degerlendirmesi-h1586797",
-    "body": "Türkiye Basketbol Federasyonu (TBF) Başkanı Hidayet Türkoğlu, Türk taraftarların önünde İzlanda'ya karşı galip geldikleri için mutlu olduklarını söyledi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c772e08b1c433.jpg?w=1200&h=675",
-    "stamp": 1795982032,
-    "guid": "5a441165f08aacfd53edf5e6908f3923a8c95fcf35600185a399eb69eab819fe"
-  },
-  {
-    "title": "ESH Spor sordu, Emre Belözoğlu yanıtladı: Aidiyetimiz değişmedi",
-    "url": "https://www.ensonhaber.com/esh-spor-sordu-emre-belozoglu-yanitladi-aidiyetimiz-degismedi-h1586801",
-    "body": "ESH Spor, Fenerbahçe Teknik Direktörü Emre Belözoğlu'na sarı-lacivertlilerin başında kendisini nasıl hissettiğini sordu.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c817bcb966847.jpg?w=1200&h=675",
-    "stamp": 1795981696,
-    "guid": "1aa6a213a65a79143069a98ce5fb0f618e608706a67aaf56cb42a14e0a1c0f18"
-  },
-  {
-    "title": "Nilüfer Belediyespor, Beşiktaş'ı mağlup etti",
-    "url": "https://www.ensonhaber.com/nilufer-belediyespor-besiktasi-maglup-etti-h1586800",
-    "body": "Sultanlar Ligi'nin 11. haftasında Nilüfer Belediyespor, Beşiktaş'ı deplasmanda 3-2 yendi.",
-    "image": "https://imgcdn.ensonhaber.com/media/esh/2026/11/29/6b0c7adcdd08b997.jpg?w=1200&h=675",
-    "stamp": 1795980016,
-    "guid": "dbdf31869bdda0962bf77eb13643a4be248f58e1bbec1e149fbebaeb1c9484f5"
   }
 ]
