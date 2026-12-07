@@ -5,7 +5,20 @@
   "havadis": {
     "status": "ok",
     "items": 60,
-    "failed": []
+    "failed": [
+      {
+        "url": "https://www.havadiskibris.com/tatlisuda-belediye-baskanligini-ubp-adayi-muharrem-ozdemir-kazandi/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/beyarmudu-belediye-baskanligina-ahmet-zort-secildi/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/gazimagusa-belediye-baskani-suleyman-ulucay-ikinci-kez-secildi/",
+        "reason": "short_or_missing_full_text"
+      }
+    ]
   },
   "ensonhaber": {
     "status": "ok",
