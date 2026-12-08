@@ -5,16 +5,7 @@
   "havadis": {
     "status": "ok",
     "items": 60,
-    "failed": [
-      {
-        "url": "https://www.havadiskibris.com/ysk-tum-sandiklarin-sayildigini-duyurdu-sonuclar-ysk-ve-mahkemelerin-web-sayfasindan-ogrenilebilir/",
-        "reason": "short_or_missing_full_text"
-      },
-      {
-        "url": "https://www.havadiskibris.com/tum-belediyelerde-meclis-uyeleri-belirlendi-2/",
-        "reason": "short_or_missing_full_text"
-      }
-    ]
+    "failed": []
   },
   "ensonhaber": {
     "status": "ok",
