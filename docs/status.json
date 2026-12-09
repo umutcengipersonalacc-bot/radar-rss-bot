@@ -5,7 +5,32 @@
   "havadis": {
     "status": "ok",
     "items": 60,
-    "failed": []
+    "failed": [
+      {
+        "url": "https://www.havadiskibris.com/yeni-donem-milletvekilleri-19-aralik-cumartesi-gunu-ant-icerek-gorevlerine-baslayacak/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/celik-kktcde-kurulacak-yeni-hukumetle-is-birligi-ve-dayanisma-icinde-olacagiz/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/misir-hedasi-barajinin-kontrolsuz-isletilmesi-su-guvenligimizi-tehdit-ediyor/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/din-isleri-baskani-moral-islam-aleminin-mubarek-uc-aylarini-ve-regaib-kandilini-kutladi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/husiler-suudi-arabistani-hedef-alan-saldiriyi-ustlendi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/bogazkoy-dikmen-bolgesinde-kesinti-olacak/",
+        "reason": "missing_image"
+      }
+    ]
   },
   "ensonhaber": {
     "status": "ok",
