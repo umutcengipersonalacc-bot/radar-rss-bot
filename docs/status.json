@@ -7,27 +7,31 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/yeni-donem-milletvekilleri-19-aralik-cumartesi-gunu-ant-icerek-gorevlerine-baslayacak/",
+        "url": "https://www.havadiskibris.com/gikadin-6nci-iste-kadinlar-zirvesi-bugun-basliyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/celik-kktcde-kurulacak-yeni-hukumetle-is-birligi-ve-dayanisma-icinde-olacagiz/",
+        "url": "https://www.havadiskibris.com/iii-girisimcilik-paneli-duzenlenecek/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/misir-hedasi-barajinin-kontrolsuz-isletilmesi-su-guvenligimizi-tehdit-ediyor/",
+        "url": "https://www.havadiskibris.com/guney-sudanda-cumhurbaskani-adayindan-ucret-yerine-inek-kabul-edilsin-teklifi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/din-isleri-baskani-moral-islam-aleminin-mubarek-uc-aylarini-ve-regaib-kandilini-kutladi/",
+        "url": "https://www.havadiskibris.com/turkiye-msb-f-35-tedarikine-yonelik-girisimlerimiz-surduruluyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/husiler-suudi-arabistani-hedef-alan-saldiriyi-ustlendi/",
+        "url": "https://www.havadiskibris.com/denizcilik-koordinasyon-komisyonu-toplantisi-ankarada-yapildi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/bogazkoy-dikmen-bolgesinde-kesinti-olacak/",
+        "url": "https://www.havadiskibris.com/zafer-burnuna-6-kilogram-yagis-dustu/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/cop-31-iklim-zirvesinin-ardindan-kuresel-etkiler-ve-kibrisa-yansimalari-baslikli-seminer-cumartesi-gunu-yapilacak/",
         "reason": "missing_image"
       }
     ]
