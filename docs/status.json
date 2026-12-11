@@ -7,31 +7,39 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/gikadin-6nci-iste-kadinlar-zirvesi-bugun-basliyor/",
+        "url": "https://www.havadiskibris.com/liderler-haspolat-ve-kiracikoy-gaziler-eylence-gecis-noktalarinin-acilmasi-konusunda-anlasti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/iii-girisimcilik-paneli-duzenlenecek/",
+        "url": "https://www.havadiskibris.com/liderler-haspolat-ve-kiracikoy-gaziler-eglence-gecis-noktalarinin-acilmasi-konusunda-anlasti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/guney-sudanda-cumhurbaskani-adayindan-ucret-yerine-inek-kabul-edilsin-teklifi/",
+        "url": "https://www.havadiskibris.com/calisma-yemegi-sona-erdi-erhurman-gazetecilerin-sorularini-yanitlayacak/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/uclu-gorusme-tamamlandi-calisma-yemegine-gecildi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/turkiye-msb-f-35-tedarikine-yonelik-girisimlerimiz-surduruluyor/",
+        "url": "https://www.havadiskibris.com/new-yorktaki-uclu-zirve-basladi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/denizcilik-koordinasyon-komisyonu-toplantisi-ankarada-yapildi/",
+        "url": "https://www.havadiskibris.com/erhurman-guterres-gorusmesi-tamamlandi-2/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/zafer-burnuna-6-kilogram-yagis-dustu/",
+        "url": "https://www.havadiskibris.com/israilde-eisenkot-hukumeti-guvenoyu-aldi-4-yillik-netanyahu-donemi-sona-erdi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/cop-31-iklim-zirvesinin-ardindan-kuresel-etkiler-ve-kibrisa-yansimalari-baslikli-seminer-cumartesi-gunu-yapilacak/",
+        "url": "https://www.havadiskibris.com/iran-devrim-muhafizlari-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/bm-afganistanda-19-milyondan-fazla-kisi-ciddi-gida-guvensizligiyle-karsi-karsiya-kalabilir/",
         "reason": "missing_image"
       }
     ]
