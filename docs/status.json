@@ -7,35 +7,43 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/en-fazla-yagis-akdeniz-ve-korucamda-kaydedildi/",
+        "url": "https://www.havadiskibris.com/kttonun-63-donem-meclis-uyeleri-belirlendi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/her-daim-doga-dostlari-ve-karpaz-dostlari-derneginden-iklim-adaleti-icin-yerel-eylem-cagrisi/",
+        "url": "https://www.havadiskibris.com/cumhurbaskani-erhurman-adaya-dondu/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/mmv-baskani-gulbahar-haklarimiz-ve-gelecegimiz-bmnin-insafina-birakilamaz/",
+        "url": "https://www.havadiskibris.com/belcika-basbakani-de-wever-butce-anlasmazligi-nedeniyle-hukumetin-istifasini-ikinci-kez-krala-sundu/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/uluslararasi-ieee-honet-2026-konferansi-tamamlandi/",
+        "url": "https://www.havadiskibris.com/rusya-moskova-bolgesi-600-ihayla-hedef-alindi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/izcan-new-york-zirvesindeki-olumlu-sonuclari-selamlarken-ozlu-gorusmelerin-baslayamamasini-ciddi-eksiklik-olarak-goruyoruz/",
+        "url": "https://www.havadiskibris.com/afganistanda-siddetli-yagislar-ve-dogal-afetler-nedeniyle-2-kisi-oldu-6-kisi-yaralandi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/ulkede-en-fazla-yagis-akdeniz-ve-korucamda-kaydedildi/",
+        "url": "https://www.havadiskibris.com/yemende-husiler-adendeki-sahil-guvenlik-komutanligi-karargahini-hedef-aldi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/medya-etik-kurulundan-kibris-gerceke-kinama/",
+        "url": "https://www.havadiskibris.com/chp-genel-baskani-kilicdaroglu-koklerimizden-gelecege-vefa-bulusmasinda-konustu/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/sirbistanda-savunma-sanayi-tesisinde-patlama-bir-olu-en-az-700-yarali/",
+        "url": "https://www.havadiskibris.com/endonezyada-cevreye-zarar-veren-iki-sirket-200-milyon-dolari-askin-tazminat-odeyecek/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/cekyada-siber-saldiri-nedeniyle-kamu-hizmetlerine-getirilen-erisim-kisitlamalari-suruyor/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/sirbistanda-muhimmat-fabrikasindaki-patlamada-olu-sayisi-11e-yarali-sayisi-1642ye-yukseldi/",
         "reason": "missing_image"
       }
     ]
