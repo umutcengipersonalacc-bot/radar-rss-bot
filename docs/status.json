@@ -7,31 +7,23 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/olumlu-kazayla-ilgili-detaylar/",
+        "url": "https://www.havadiskibris.com/incirli-ankara-temaslarinin-ardindan-ercanda-basin-toplantisi-duzenledi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/olumlu-trafik-kazasi-iki-kisi-hayatini-kaybetti/",
+        "url": "https://www.havadiskibris.com/lefkosa-iskele-anayolunda-kaza4-yarali/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/ab-disisleri-bakanlari-israil-ile-iliskileri-yenileme-firsati-dogduguna-inaniyor/",
+        "url": "https://www.havadiskibris.com/trump-s-400-konusunda-aciklama-yapti-o-sorun-cozuldu-cumhurbaskani-erdogan-o-sorunu-halletti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/iran-ordusu-hurmuz-bogazinda-mayina-carpan-petrol-tankeri-alev-aldi/",
-        "reason": "missing_image"
+        "url": "https://www.havadiskibris.com/catalkoyde-persembe-gunu-3-saatlik-elektrik-kesintisi/",
+        "reason": "short_or_missing_full_text"
       },
       {
-        "url": "https://www.havadiskibris.com/kripto-piyasasina-yonelik-saldirilarda-2026da-yaklasik-9-milyar-dolar-kayipla-rekor-kirildi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/miamide-g20-liderler-zirvesi-basladi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/uluslararasi-orman-yangini-semineri-carsamba-gunu-girnede-yapiliyor/",
+        "url": "https://www.havadiskibris.com/borsa-istanbul-gunu-yukselisle-tamamladi-3/",
         "reason": "missing_image"
       }
     ]
