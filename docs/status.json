@@ -7,27 +7,38 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/yeni-israil-disisleri-bakani-lapid-onumuzdeki-yillarda-bir-filistin-devleti-kurulmayacak/",
+        "url": "https://www.havadiskibris.com/olumlu-kazayla-ilgili-detaylar/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/nijeryada-cumhurbaskani-adayi-atiku-abubakarin-konvoyuna-silahli-saldirida-2-kisi-oldu/",
+        "url": "https://www.havadiskibris.com/olumlu-trafik-kazasi-iki-kisi-hayatini-kaybetti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/yemende-hukumet-gucleri-ile-iran-destekli-husiler-arasinda-taiz-cephelerinde-catismalar-yogunlasti/",
+        "url": "https://www.havadiskibris.com/ab-disisleri-bakanlari-israil-ile-iliskileri-yenileme-firsati-dogduguna-inaniyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/tc-disisleri-bakani-fidan-ab-ile-kurum-olarak-ilerlemeyen-hususlar-var/",
+        "url": "https://www.havadiskibris.com/iran-ordusu-hurmuz-bogazinda-mayina-carpan-petrol-tankeri-alev-aldi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/kripto-piyasasina-yonelik-saldirilarda-2026da-yaklasik-9-milyar-dolar-kayipla-rekor-kirildi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/miamide-g20-liderler-zirvesi-basladi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/uluslararasi-orman-yangini-semineri-carsamba-gunu-girnede-yapiliyor/",
         "reason": "missing_image"
       }
     ]
   },
   "ensonhaber": {
-    "status": "ok",
-    "items": 60,
-    "failed": []
+    "status": "error",
+    "detail": "403 Client Error: Forbidden for url: https://www.ensonhaber.com/rss/ensonhaber.xml"
   },
   "tak": {
     "status": "disabled_or_unconfigured"
