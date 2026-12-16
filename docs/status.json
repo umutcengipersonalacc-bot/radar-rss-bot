@@ -7,23 +7,35 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/erhurman-cumhurbaskanligi-hic-kimsenin-siyasi-gorusune-bakmadan-dayanisma-icinde-ve-birlikte-calismaya-hazir/",
+        "url": "https://www.havadiskibris.com/israil-ordusunun-suriyenin-guneyinde-bm-tesisine-saldirisinda-3-asker-oldu/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/tugcu-teknecikte-14-gunluk-yakit-kaldi-gaz-turbinlerindeki-stok-25-gunluk-duzeyde/",
+        "url": "https://www.havadiskibris.com/guterres-israilin-vurdugu-suriyedeki-bm-tesisinde-olen-askerler-icin-derin-uzuntu-duydugunu-belirtti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/posta-dairesinin-yeni-pul-serisi-ve-ilk-gun-zarfi-yarin-satisa-sunulacak/",
+        "url": "https://www.havadiskibris.com/guterres-guclu-ulkeler-uluslararasi-hukuku-hice-saydiginda-digerlerine-de-ayni-seyi-yapma-ruhsati-veriyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/akin-gurlek-fon-sorusturmasinda-679-supheli-var-140i-tutuklu/",
+        "url": "https://www.havadiskibris.com/kib-tek-yonetim-kurulu-baskani-uzun-ulkemiz-enerjide-sorun-yasamaz/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/socialtech-lab-erken-asama-girisimcilere-yonelik-venture-builder-programina-basvurularin-acildigini-duyurdu/",
+        "url": "https://www.havadiskibris.com/gecitkale-ile-camlicada-yarin-elektrik-kesintisi-olacak/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/under-one-sky-astronomi-festivali-19-aralik-cumartesi-ara-bolgede/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/kosovada-dogrulanan-kizamik-vakasi-sayisi-524e-cikti/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/ingilterede-bbcnin-finansmani-icin-tum-hanelerden-yillik-150-sterlin-alinacak/",
         "reason": "missing_image"
       }
     ]
