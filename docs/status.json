@@ -7,6 +7,14 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/kibris-turk-ticaret-odasi-baskani-ali-basman-oldu/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/ozgur-hizmet-derneginden-guzelyurt-kurtulus-ilkokuluna-egitici-oyuncak-bagisi/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
         "url": "https://www.havadiskibris.com/israil-ordusunun-suriyenin-guneyinde-bm-tesisine-saldirisinda-3-asker-oldu/",
         "reason": "missing_image"
       },
@@ -25,14 +33,6 @@
       {
         "url": "https://www.havadiskibris.com/gecitkale-ile-camlicada-yarin-elektrik-kesintisi-olacak/",
         "reason": "short_or_missing_full_text"
-      },
-      {
-        "url": "https://www.havadiskibris.com/under-one-sky-astronomi-festivali-19-aralik-cumartesi-ara-bolgede/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/kosovada-dogrulanan-kizamik-vakasi-sayisi-524e-cikti/",
-        "reason": "missing_image"
       }
     ]
   },
