@@ -7,31 +7,35 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/worldfood-istanbul-fuarinda-kktc-stantlarina-ilgi-suruyor/",
+        "url": "https://www.havadiskibris.com/buckingham-sarayi-lordlar-kamarasinin-kaldirilmasi-planina-iliskin-hukumetle-gorusmeler-yurutuyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/ingiltere-basbakani-burnham-ulkeyi-yeniden-sekillendirmeyi-hedefleyen-10-yillik-planini-acikladi/",
+        "url": "https://www.havadiskibris.com/iran-cumhurbaskani-pezeskiyan-irani-ne-savas-ne-baris-durumundan-cikarmak-istiyoruz/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/ingiltere-deniz-ticaret-operasyonlari-hurmuz-bogazinda-bir-petrol-tankerinin-daha-vuruldugunu-duyurdu/",
+        "url": "https://www.havadiskibris.com/bm-genel-sekreteri-guterres-suriyedeki-bm-yerleskesinin-vurulmasini-en-guclu-sekilde-kinadi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/nereli-ozlem-kadiraga-ile-kultur-ve-sanat-alaninda-yeni-projeleri-degerlendirdi/",
+        "url": "https://www.havadiskibris.com/ecb-baskani-lagardedan-kalici-enerji-soku-ve-belirsizlik-vurgusu/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/uluslararasi-af-orgutu-abd-iran-savasinda-askerlerini-korumak-icin-arap-ulkelerindeki-sivilleri-tehlikeye-atti/",
+        "url": "https://www.havadiskibris.com/abd-temsilciler-meclisindeki-oylamada-epstein-tasarisina-iliskin-trumpin-vetosu-ezici-cogunlukla-asildi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/hamas-gazzede-aileler-cadirlarda-soguk-ve-sellerle-mucadele-ederken-baris-planindan-bahsetmenin-anlami-yok/",
+        "url": "https://www.havadiskibris.com/hamas-israil-gazzedeki-saglik-sistemine-yonelik-kasten-bogma-politikasini-surduruyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/cin-ve-abd-gecici-tarife-uzlasmasinin-suresini-uzatmak-icin-calisacak/",
+        "url": "https://www.havadiskibris.com/calisma-ve-sosyal-guvenlik-bakanligi-otizm-merkezine-yonelik-istihdam-iddialari-asilsiz-ve-mesnetsiz/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/bmgkde-bm-genel-sekreterinin-yerine-gececek-ismi-belirlemek-icin-yapilan-oylamada-uzlasma-saglanamadi/",
         "reason": "missing_image"
       }
     ]
