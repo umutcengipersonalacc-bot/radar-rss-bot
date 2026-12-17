@@ -7,32 +7,32 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/kibris-turk-ticaret-odasi-baskani-ali-basman-oldu/",
+        "url": "https://www.havadiskibris.com/worldfood-istanbul-fuarinda-kktc-stantlarina-ilgi-suruyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/ozgur-hizmet-derneginden-guzelyurt-kurtulus-ilkokuluna-egitici-oyuncak-bagisi/",
-        "reason": "short_or_missing_full_text"
-      },
-      {
-        "url": "https://www.havadiskibris.com/israil-ordusunun-suriyenin-guneyinde-bm-tesisine-saldirisinda-3-asker-oldu/",
+        "url": "https://www.havadiskibris.com/ingiltere-basbakani-burnham-ulkeyi-yeniden-sekillendirmeyi-hedefleyen-10-yillik-planini-acikladi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/guterres-israilin-vurdugu-suriyedeki-bm-tesisinde-olen-askerler-icin-derin-uzuntu-duydugunu-belirtti/",
+        "url": "https://www.havadiskibris.com/ingiltere-deniz-ticaret-operasyonlari-hurmuz-bogazinda-bir-petrol-tankerinin-daha-vuruldugunu-duyurdu/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/guterres-guclu-ulkeler-uluslararasi-hukuku-hice-saydiginda-digerlerine-de-ayni-seyi-yapma-ruhsati-veriyor/",
+        "url": "https://www.havadiskibris.com/nereli-ozlem-kadiraga-ile-kultur-ve-sanat-alaninda-yeni-projeleri-degerlendirdi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/kib-tek-yonetim-kurulu-baskani-uzun-ulkemiz-enerjide-sorun-yasamaz/",
+        "url": "https://www.havadiskibris.com/uluslararasi-af-orgutu-abd-iran-savasinda-askerlerini-korumak-icin-arap-ulkelerindeki-sivilleri-tehlikeye-atti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/gecitkale-ile-camlicada-yarin-elektrik-kesintisi-olacak/",
-        "reason": "short_or_missing_full_text"
+        "url": "https://www.havadiskibris.com/hamas-gazzede-aileler-cadirlarda-soguk-ve-sellerle-mucadele-ederken-baris-planindan-bahsetmenin-anlami-yok/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/cin-ve-abd-gecici-tarife-uzlasmasinin-suresini-uzatmak-icin-calisacak/",
+        "reason": "missing_image"
       }
     ]
   },
