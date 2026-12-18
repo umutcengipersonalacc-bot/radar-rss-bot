@@ -7,6 +7,18 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/sterlin-6695-tl-euro-5530-tl-dolar-5150-tlden-islem-goruyor/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/brent-petrol-8939-dolardan-islem-goruyor/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/abd-kongresi-trumpin-vetosunu-gecersiz-kildi-epstein-belgelerinin-yayinlanmasi-yasalasti/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/buckingham-sarayi-lordlar-kamarasinin-kaldirilmasi-planina-iliskin-hukumetle-gorusmeler-yurutuyor/",
         "reason": "missing_image"
       },
@@ -24,18 +36,6 @@
       },
       {
         "url": "https://www.havadiskibris.com/abd-temsilciler-meclisindeki-oylamada-epstein-tasarisina-iliskin-trumpin-vetosu-ezici-cogunlukla-asildi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/hamas-israil-gazzedeki-saglik-sistemine-yonelik-kasten-bogma-politikasini-surduruyor/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/calisma-ve-sosyal-guvenlik-bakanligi-otizm-merkezine-yonelik-istihdam-iddialari-asilsiz-ve-mesnetsiz/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/bmgkde-bm-genel-sekreterinin-yerine-gececek-ismi-belirlemek-icin-yapilan-oylamada-uzlasma-saglanamadi/",
         "reason": "missing_image"
       }
     ]
