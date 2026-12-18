@@ -7,10 +7,6 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/ab-arastirmaci-gazetecilik-yarismasi-odulleri-aciklandi/",
-        "reason": "missing_image"
-      },
-      {
         "url": "https://www.havadiskibris.com/husiler-suudi-arabistandaki-petrol-ve-enerji-tesisleri-ile-askeri-hedeflere-5-saldiri-duzenledik/",
         "reason": "missing_image"
       },
