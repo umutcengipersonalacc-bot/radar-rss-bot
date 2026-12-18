@@ -7,35 +7,39 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/13-maas-odemeleri-22-aralik-sali-gunu-yapilacak/",
+        "url": "https://www.havadiskibris.com/ab-arastirmaci-gazetecilik-yarismasi-odulleri-aciklandi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/abonelerimizin-dikkatine/",
+        "url": "https://www.havadiskibris.com/husiler-suudi-arabistandaki-petrol-ve-enerji-tesisleri-ile-askeri-hedeflere-5-saldiri-duzenledik/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/kanadanin-dogu-kiyilarinda-gri-balina-ve-atlantik-morsunun-nesli-tukendi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/rusyanin-sikotan-adasi-aciklarinda-71-buyuklugunde-deprem/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/belcikada-sahte-oldugu-degerlendirilen-6-bin-500e-yakin-sanat-eserine-el-konuldu/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/ubp-parti-meclisi-ubp-tuzuk-kurultayinin-mart-ayi-sonuna-kadar-yapilmasini-onayladi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/guterresten-gocmenlik-konusunda-kayitsizlik-yerine-insanligi-secme-cagrisi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/basbakanlik-mustesari-b-o-tutuklandiyarin-mahkemeye-cikarilmasi-bekleniyor/",
         "reason": "short_or_missing_full_text"
       },
       {
-        "url": "https://www.havadiskibris.com/magusaya-gazi-unvani-verilis-gunu-toreni-26-aralikta-yapilacak/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ab-ukrayna-ve-moldova-ile-uyelik-muzakerelerinde-tum-fasil-kumelerini-acti/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/fidan-berlinde-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti/",
-        "reason": "short_or_missing_full_text"
-      },
-      {
-        "url": "https://www.havadiskibris.com/bayindirlik-ve-ulastirma-bakanligindan-duyuru/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/21-25-aralik-milli-mucadele-ve-sehitler-haftasi-sehitler-ulke-genelinde-duzenlenecek-torenlerle-anilacak/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/don-hadisesi-bekleniyor/",
+        "url": "https://www.havadiskibris.com/ingilterede-eski-rahip-11-kadina-tecavuz-ve-cinsel-saldiri-suclarindan-16-yil-hapse-mahkum-edildi/",
         "reason": "missing_image"
       }
     ]
