@@ -7,35 +7,35 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/sterlin-6695-tl-euro-5530-tl-dolar-5150-tlden-islem-goruyor/",
+        "url": "https://www.havadiskibris.com/13-maas-odemeleri-22-aralik-sali-gunu-yapilacak/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/brent-petrol-8939-dolardan-islem-goruyor/",
+        "url": "https://www.havadiskibris.com/abonelerimizin-dikkatine/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/magusaya-gazi-unvani-verilis-gunu-toreni-26-aralikta-yapilacak/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/abd-kongresi-trumpin-vetosunu-gecersiz-kildi-epstein-belgelerinin-yayinlanmasi-yasalasti/",
+        "url": "https://www.havadiskibris.com/ab-ukrayna-ve-moldova-ile-uyelik-muzakerelerinde-tum-fasil-kumelerini-acti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/buckingham-sarayi-lordlar-kamarasinin-kaldirilmasi-planina-iliskin-hukumetle-gorusmeler-yurutuyor/",
+        "url": "https://www.havadiskibris.com/fidan-berlinde-r4-disisleri-bakanlari-toplantisina-ev-sahipligi-yapti/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/bayindirlik-ve-ulastirma-bakanligindan-duyuru/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/iran-cumhurbaskani-pezeskiyan-irani-ne-savas-ne-baris-durumundan-cikarmak-istiyoruz/",
+        "url": "https://www.havadiskibris.com/21-25-aralik-milli-mucadele-ve-sehitler-haftasi-sehitler-ulke-genelinde-duzenlenecek-torenlerle-anilacak/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/bm-genel-sekreteri-guterres-suriyedeki-bm-yerleskesinin-vurulmasini-en-guclu-sekilde-kinadi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ecb-baskani-lagardedan-kalici-enerji-soku-ve-belirsizlik-vurgusu/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/abd-temsilciler-meclisindeki-oylamada-epstein-tasarisina-iliskin-trumpin-vetosu-ezici-cogunlukla-asildi/",
+        "url": "https://www.havadiskibris.com/don-hadisesi-bekleniyor/",
         "reason": "missing_image"
       }
     ]
