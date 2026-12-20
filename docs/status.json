@@ -7,6 +7,30 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/ulusal-turk-kuruluslari-dunya-konseyi-baskani-yusuftan-taka-kutlama/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/bayindirlik-ve-ulastirma-bakani-dr-faiz-sucuoglundan-taka-kutlama-mesaji/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/basbakan-ustelden-21-25-aralik-milli-mucadele-ve-sehitler-haftasi-mesaji/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/bayindirlik-ve-ulastirma-bakani-sucuoglundan-21-25-aralik-milli-mucadele-ve-sehitler-haftasi-mesaji/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/erhurman-kapilarla-ilgili-kararlarin-gereklerini-en-kisa-surede-yerine-getirecegiz/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/erhurman-kapilarla-ilgili-kararlarin-geregini-en-kisa-surede-yerine-getirecegiz/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/iskelede-bir-dairede-cikan-yangin-sonduruldu/",
         "reason": "short_or_missing_full_text"
       },
@@ -20,30 +44,6 @@
       },
       {
         "url": "https://www.havadiskibris.com/kibris-turk-gazeteciler-birliginden-taka-kutlama-mesaji/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/hizbullah-lubnandaki-sokak-gosterileri-hedefine-ulasilana-kadar-surecek/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/iranda-enerji-tasarrufu-kapsaminda-tum-kamu-kurumlari-sali-gunu-tatil-edildi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ingilterede-yasayan-donut-en-yuksek-sesli-evcil-kedi-olarak-guinnesse-girdi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/din-isleri-baskani-moraldan-21-25-aralik-milli-mucadele-ve-sehitler-haftasi-mesaji/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/nereliden-taka-kutlama-mesaji/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ecevit-kibris-turk-halkinin-varolus-mucadelesi-asla-unutulmamali/",
         "reason": "missing_image"
       }
     ]
