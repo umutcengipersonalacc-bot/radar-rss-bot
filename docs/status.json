@@ -7,6 +7,34 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/iskelede-bir-dairede-cikan-yangin-sonduruldu/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/sila-usar-incirli-takin-53-yilini-kutladi-takin-kurumsal-kimliginin-mesleki-bagimsizliginin-ve-guvenilir-habercilik-anlayisinin-korunmasi-hepimizin-sorumlulugudur/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/besinci-cumhurbaskani-tatardan-taka-kutlama-mesaji/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/kibris-turk-gazeteciler-birliginden-taka-kutlama-mesaji/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/hizbullah-lubnandaki-sokak-gosterileri-hedefine-ulasilana-kadar-surecek/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/iranda-enerji-tasarrufu-kapsaminda-tum-kamu-kurumlari-sali-gunu-tatil-edildi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/ingilterede-yasayan-donut-en-yuksek-sesli-evcil-kedi-olarak-guinnesse-girdi/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/din-isleri-baskani-moraldan-21-25-aralik-milli-mucadele-ve-sehitler-haftasi-mesaji/",
         "reason": "missing_image"
       },
@@ -16,30 +44,6 @@
       },
       {
         "url": "https://www.havadiskibris.com/ecevit-kibris-turk-halkinin-varolus-mucadelesi-asla-unutulmamali/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/kibris-turk-esnaf-ve-zanaatkarlar-odasi-ile-kasaplar-birligi-yilbasi-oncesi-et-fiyatlarindaki-artisa-dikkat-cekti/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ukrayna-rusya-bu-hafta-fuze-iha-ve-gudumlu-bombalarla-saldirilar-duzenledi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/robin-cuma-aksami-girnede-sahnelenecek/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/disisleri-bakani-fidan-17-buyukelciler-konferansinin-acilisinda-konustu/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/eisenkot-netanyahu-yanlilarinin-siyasi-amaclar-icin-siddete-basvurmasina-izin-vermeyeceklerini-soyledi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/geleneksel-noel-kutlamasi-25-aralikta-iskele-halk-plajinda-yapiliyor/",
         "reason": "missing_image"
       }
     ]
