@@ -7,43 +7,39 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/ulusal-turk-kuruluslari-dunya-konseyi-baskani-yusuftan-taka-kutlama/",
+        "url": "https://www.havadiskibris.com/guzelyurtta-sehitleri-anma-toreni-duzenlendi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/bayindirlik-ve-ulastirma-bakani-dr-faiz-sucuoglundan-taka-kutlama-mesaji/",
+        "url": "https://www.havadiskibris.com/iran-devrim-muhafizlari-abdnin-deniz-ablukasini-yakinda-kiracagiz/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/basbakan-ustelden-21-25-aralik-milli-mucadele-ve-sehitler-haftasi-mesaji/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/bayindirlik-ve-ulastirma-bakani-sucuoglundan-21-25-aralik-milli-mucadele-ve-sehitler-haftasi-mesaji/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/erhurman-kapilarla-ilgili-kararlarin-gereklerini-en-kisa-surede-yerine-getirecegiz/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/erhurman-kapilarla-ilgili-kararlarin-geregini-en-kisa-surede-yerine-getirecegiz/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/iskelede-bir-dairede-cikan-yangin-sonduruldu/",
+        "url": "https://www.havadiskibris.com/vanda-54-buyuklugunde-deprem/",
         "reason": "short_or_missing_full_text"
       },
       {
-        "url": "https://www.havadiskibris.com/sila-usar-incirli-takin-53-yilini-kutladi-takin-kurumsal-kimliginin-mesleki-bagimsizliginin-ve-guvenilir-habercilik-anlayisinin-korunmasi-hepimizin-sorumlulugudur/",
+        "url": "https://www.havadiskibris.com/yagis-yok-sicaklik-19-22-derece-dolaylarinda-olacak/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/besinci-cumhurbaskani-tatardan-taka-kutlama-mesaji/",
+        "url": "https://www.havadiskibris.com/openaiin-kendi-aralarinda-sanal-dugun-duzenleyen-yapay-zeka-ajanlari-tartisma-yaratti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/kibris-turk-gazeteciler-birliginden-taka-kutlama-mesaji/",
+        "url": "https://www.havadiskibris.com/omurlu-gecmiste-yasananlarin-hatirlanmasinin-bir-sorumluluk-oldugunu-soyledi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/avustralyada-iki-youtuber-ingiltereye-ait-ucak-gemisine-gizlice-takip-cihazi-yerlestirdi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/hddd-ve-ksattan-gazimagusa-belediyesine-doga-dostu-uygulamalar-cagrisi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/kibtes-milli-mucadelenin-egitim-yoluyla-dogru-sekilde-ogretilmesi-hayati-bir-sorumluluk/",
         "reason": "missing_image"
       }
     ]
