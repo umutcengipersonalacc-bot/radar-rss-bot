@@ -7,23 +7,39 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/bm-sudanda-ocak-ekim-doneminde-2-bin-230dan-fazla-sivil-olduruldu/",
+        "url": "https://www.havadiskibris.com/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/turkiye-cumhurbaskani-erdogan-turkiye-kuresel-siyasetteki-agirligini-artiriyor/",
+        "url": "https://www.havadiskibris.com/lefkosa-kuzey-cevre-yolundaki-trafik-kazasinda-bir-kisi-agir-yaralandi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/israil-7-ekime-katildigi-iddia-edilen-filistinlilerin-yargilanmasi-icin-ozel-mahkemenin-insasina-basladi/",
+        "url": "https://www.havadiskibris.com/rusya-ukraynada-enerji-ve-ulasim-altyapisi-ile-yuk-gemilerini-vurduk/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/sudanin-dogusundaki-altin-madeninde-meydana-gelen-gocukte-35-kisi-oldu/",
+        "url": "https://www.havadiskibris.com/khyd-baskani-kanliadadan-kurulacak-hukumete-cagri-kanserle-mucadele-devlet-politikasi-olmali/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/ureticiyle-tuketiciyi-bulusturacak-sali-pazari-yarin-gazimagusa-bandabuliyada-kurulacak/",
+        "url": "https://www.havadiskibris.com/sudanin-guney-darfur-eyaletinde-iha-saldirisinda-en-az-43-sivil-oldu/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/hurmuz-bogazinda-abdye-ait-mq-1-tipi-iha-dusuruldu/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/mustesar-b-o-ya-6-gun-daha-tutukluluk-polis-dun-yeni-sikayet-yapildi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/merdivenler-kitap-lansmani-ve-anma-gecesi-25-aralikta-duzenlenecek/",
         "reason": "missing_image"
       }
     ]
