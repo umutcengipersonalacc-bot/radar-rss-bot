@@ -7,6 +7,10 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/sirbistanda-eski-basbakan-vucevic-gozaltina-alindi/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddiasiyla-robloxa-dava-acti/",
         "reason": "missing_image"
       },
@@ -37,10 +41,6 @@
       {
         "url": "https://www.havadiskibris.com/turkiye-cumhurbaskani-erdogan-basbakan-unal-usteli-kabul-etti/",
         "reason": "short_or_missing_full_text"
-      },
-      {
-        "url": "https://www.havadiskibris.com/israil-hollanda-merkezli-yapay-zeka-sirketi-nebius-ile-778-milyon-dolarlik-anlasma-imzaladi/",
-        "reason": "missing_image"
       }
     ]
   },
