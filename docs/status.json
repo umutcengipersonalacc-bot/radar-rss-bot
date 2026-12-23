@@ -7,39 +7,35 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/sirbistanda-eski-basbakan-vucevic-gozaltina-alindi/",
+        "url": "https://www.havadiskibris.com/borak-eko-turizm-icin-tehlike-canlari-caliyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddiasiyla-robloxa-dava-acti/",
+        "url": "https://www.havadiskibris.com/imodan-afet-bilincine-yonelik-oyun-deprem-kahramanlari/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/sirbistanda-belgrad-belediye-baskani-sapic-gozaltina-alindi/",
+        "url": "https://www.havadiskibris.com/irak-basbakani-zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/bulgaristan-koridor-8in-5-yilda-tamamlanmasini-bekliyor/",
+        "url": "https://www.havadiskibris.com/israil-cumhurbaskani-herzog-ile-bassavci-miara-netanyahunun-yolsuzluk-davalarini-sonuclandirmayi-gorustu/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/turkiye-milli-savunma-bakani-guler-basbakan-ustel-ile-gorustu/",
-        "reason": "short_or_missing_full_text"
-      },
-      {
-        "url": "https://www.havadiskibris.com/gazimagusada-60-yasindaki-sahis-kuyuya-duserek-yaralandi/",
+        "url": "https://www.havadiskibris.com/anthropicin-yapay-zeka-ajanlari-sanilandan-daha-fazla-yalana-ve-hileye-basvurdu/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/abd-savunma-bakani-senatoda-iran-konusunda-ifade-vermeye-cagrildi/",
+        "url": "https://www.havadiskibris.com/abd-ordusunu-hedef-alan-iran-ihalarinda-nvidia-ciplerinin-kullanildigi-iddia-edildi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/guney-afrikada-temel-ilac-stoklari-kritik-seviyelere-geriledi/",
+        "url": "https://www.havadiskibris.com/ukrayna-rusyanin-kiev-ve-zaporijyaya-yonelik-saldirilarinda-9-kisi-hayatini-kaybetti/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/turkiye-cumhurbaskani-erdogan-basbakan-unal-usteli-kabul-etti/",
+        "url": "https://www.havadiskibris.com/doviz-kurlari-4/",
         "reason": "short_or_missing_full_text"
       }
     ]
