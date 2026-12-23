@@ -7,6 +7,22 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/ctp-genel-baskani-sila-usar-incirli-koalisyon-gorusmelerinde-onemli-ilerleme-saglandi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/cumhurbaskani-erhurman-tmknin-etkililigi-bir-kez-daha-goruldu/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/ingilterede-saglik-uzmanlari-grip-sezonunun-erken-baslamasinin-ardindan-noel-uyarisinda-bulundu/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/siber-saldiri-endisesi-avrupa-merkez-bankasi-evde-nakit-para-bulundurun/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/borsa-istanbul-gunu-yukselisle-tamamladi-4/",
         "reason": "missing_image"
       },
@@ -24,26 +40,6 @@
       },
       {
         "url": "https://www.havadiskibris.com/fransada-grip-kovid-19-ve-bronsiolit-salgini-nedeniyle-hastanelere-basvurular-artti/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/dilekkayada-cocuk-hirsizligi-23-yasindaki-baba-tutuklandi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/von-der-leyenin-noel-videosu-avrupa-basininda-alay-konusu-oldu/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/tarihten-gelecege-kibris-turk-milli-mucadelesi-ve-sehitlerimizin-mirasi-baslikli-seminer-duzenleniyor/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ispanyadaki-pirene-daglarinda-helikopterin-dusmesi-sonucu-3-kisi-oldu/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ctp-guzelyurt-belediye-meclis-uyelerinden-belediye-baskanina-cagri-belediye-meclisini-ivedilikle-toplantiya-cagirin/",
         "reason": "missing_image"
       }
     ]
