@@ -7,35 +7,39 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/sterlin-66-tl-euro-5525-tl-dolar-5165-tlden-islem-goruyor/",
+        "url": "https://www.havadiskibris.com/yuksek-mahkeme-pazartesiden-itibaren-metehandaki-yeni-binasinda-hizmet-verecek/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/tatar-hatayda-konustu-turkiyenin-bizi-tanimasi-100-ulkenin-tanimasina-bedeldir/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/turkiyenin-londra-buyukelcisi-mehmet-kemal-bozay-oldu/",
+        "url": "https://www.havadiskibris.com/guzelyurt-polis-muduru-huseyin-kafadan-ozcinara-ziyaret/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/bm-catherine-pollardi-gecici-genel-sekreter-olarak-atadi/",
+        "url": "https://www.havadiskibris.com/abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/ctp-genel-baskani-sila-usar-incirli-koalisyon-gorusmelerinde-onemli-ilerleme-saglandi/",
+        "url": "https://www.havadiskibris.com/sucuoglu-brtk-kibris-turk-halkinin-sesini-dunyaya-duyurma-misyonuyla-onemli-bir-gorev-ustlendi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/cumhurbaskani-erhurman-tmknin-etkililigi-bir-kez-daha-goruldu/",
+        "url": "https://www.havadiskibris.com/ankarada-462-litre-sivi-metamfetamin-ele-gecirildi-4-kisi-gozaltina-alindi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/ingilterede-saglik-uzmanlari-grip-sezonunun-erken-baslamasinin-ardindan-noel-uyarisinda-bulundu/",
+        "url": "https://www.havadiskibris.com/gazimagusa-ticaret-lisesi-istanbul-gastronomi-festivalinde-uc-madalya-kazandi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/siber-saldiri-endisesi-avrupa-merkez-bankasi-evde-nakit-para-bulundurun/",
+        "url": "https://www.havadiskibris.com/yunanistanda-kovid-19-ve-gripten-bir-haftada-33-olum/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/borsa-istanbul-gunu-yukselisle-tamamladi-4/",
+        "url": "https://www.havadiskibris.com/ertugruloglundan-brtkya-kutlama-tarihi-bir-misyon-ustlendi/",
         "reason": "missing_image"
       }
     ]
