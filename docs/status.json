@@ -7,6 +7,18 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/sterlin-66-tl-euro-5525-tl-dolar-5165-tlden-islem-goruyor/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/turkiyenin-londra-buyukelcisi-mehmet-kemal-bozay-oldu/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/bm-catherine-pollardi-gecici-genel-sekreter-olarak-atadi/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/ctp-genel-baskani-sila-usar-incirli-koalisyon-gorusmelerinde-onemli-ilerleme-saglandi/",
         "reason": "missing_image"
       },
@@ -24,22 +36,6 @@
       },
       {
         "url": "https://www.havadiskibris.com/borsa-istanbul-gunu-yukselisle-tamamladi-4/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/kamacioglu-yeni-hukumetten-sanayi-ust-kurulu-olusturulmasini-talep-ediyoruz/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/vechi-tmk-kibrisli-rumlarin-mulkiyet-talepleri-icin-etkin-bir-ic-hukuk-yolu-olarak-gorevine-devam-ediyor/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/merkez-bankasi-bankacilik-sektoru-ve-ekonomik-gostergelere-iliskin-verileri-paylasti/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/fransada-grip-kovid-19-ve-bronsiolit-salgini-nedeniyle-hastanelere-basvurular-artti/",
         "reason": "missing_image"
       }
     ]
