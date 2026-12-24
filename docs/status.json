@@ -7,6 +7,26 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/evkaf-kapali-marastaki-vakif-mulkiyeti-meselesi-munferit-bir-tasinmaz-uyusmazligindan-ibaret-degildir/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/belcika-10-f-16-savas-ucaginin-ukraynaya-devredilmesini-ongoren-anlasmayi-imzaladi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/sera-ureticilerinin-firtina-zararlari-odendi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/yeltekin-cypruvex-calisanlarina-sahip-cikilmadi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/agrotur-ussu-cevresinde-verilen-alarm-kaldirildi/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/yuksek-mahkeme-pazartesiden-itibaren-metehandaki-yeni-binasinda-hizmet-verecek/",
         "reason": "short_or_missing_full_text"
       },
@@ -20,26 +40,6 @@
       },
       {
         "url": "https://www.havadiskibris.com/abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/sucuoglu-brtk-kibris-turk-halkinin-sesini-dunyaya-duyurma-misyonuyla-onemli-bir-gorev-ustlendi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ankarada-462-litre-sivi-metamfetamin-ele-gecirildi-4-kisi-gozaltina-alindi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/gazimagusa-ticaret-lisesi-istanbul-gastronomi-festivalinde-uc-madalya-kazandi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/yunanistanda-kovid-19-ve-gripten-bir-haftada-33-olum/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ertugruloglundan-brtkya-kutlama-tarihi-bir-misyon-ustlendi/",
         "reason": "missing_image"
       }
     ]
