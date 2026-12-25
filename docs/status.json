@@ -7,6 +7,10 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/ctp-parti-meclisi-ctp-tdp-koalisyon-hukumetini-onayladi-kabine-29-aralikta-cumhurbaskanina-sunulacak/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/cevre-koruma-dairesi-tarafindan-verilen-muzik-izinleri-yeni-yilda-da-gecerli-olacak/",
         "reason": "missing_image"
       },
@@ -36,10 +40,6 @@
       },
       {
         "url": "https://www.havadiskibris.com/pilli-birkan-uzunu-andi-ulkesine-duydugu-sevgiyi-tum-dunyaya-gosterdi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/taizdeki-catismalarda-325-husi-olduruldu/",
         "reason": "missing_image"
       }
     ]
