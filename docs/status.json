@@ -7,6 +7,10 @@
     "items": 60,
     "failed": [
       {
+        "url": "https://www.havadiskibris.com/ctp-56-yasinda-ctpnin-kurulus-yil-donumu-resepsiyonla-kutlandi/",
+        "reason": "missing_image"
+      },
+      {
         "url": "https://www.havadiskibris.com/ortak-vizyondan-aciklama-yeni-hukumet-cesur-adimlar-atsin-destege-haziriz/",
         "reason": "missing_image"
       },
@@ -24,10 +28,6 @@
       },
       {
         "url": "https://www.havadiskibris.com/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/polisiye-olaylar-ikamet-izinsiz-40-kisi-tutuklandi/",
         "reason": "missing_image"
       }
     ]
