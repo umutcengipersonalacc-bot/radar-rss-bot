@@ -7,31 +7,35 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/yeni-zelandada-orman-yangini-nedeniyle-16-ev-kul-oldu/",
+        "url": "https://www.havadiskibris.com/en-fazla-yagis-mallidagda-kaydedildi/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/bekirpasa-lisesi-heyeti-iskele-belediye-baskani-nereliyi-ziyaret-etti/",
+        "url": "https://www.havadiskibris.com/dau-kadin-kooperatiflerine-yonelik-mentorluk-ve-dayanisma-agi-kuracak/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/belcikada-siber-saldirilarin-hedefi-olan-kurum-ve-kuruluslara-iktidar-ortagi-mr-de-eklendi/",
+        "url": "https://www.havadiskibris.com/kibrista-rum-katliamlarinda-40-yakinini-yitiren-hasan-ergec-52-yil-onceki-zulmu-anlatti/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/ukmto-suudi-arabistan-aciklarindaki-bir-tankere-muhimmat-isabet-etti/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/kibris-turk-narenciye-ureticileri-birligi-yonetimi-belirlendi-baskan-alioglu/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/iran-cumhurbaskani-fuze-ve-iha-uretiminin-kesintisiz-surmesini-saglayacak-sekilde-planlama-yaptik/",
+        "reason": "short_or_missing_full_text"
+      },
+      {
+        "url": "https://www.havadiskibris.com/cumhurbaskanligi-saglik-danismani-serakinci-ocak-ayi-ortalarinda-grip-vakalarinda-kismi-artis-yasanabilir/",
         "reason": "missing_image"
       },
       {
-        "url": "https://www.havadiskibris.com/lubnanda-hizbullah-destekcileri-beyrutta-havalimanina-cikan-tum-yollari-trafige-kapatti/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/almanyada-hukumet-halki-kiskirtmaktan-hapis-cezasi-alanlara-milletvekili-adayligini-yasaklamayi-planliyor/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/narenciye-ureticilerinden-yilbasindan-once-odeme-cagrisi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/kiev-belediye-baskani-klicko-rusyanin-baskente-fuzeli-saldiri-duzenledigini-belirtti/",
+        "url": "https://www.havadiskibris.com/japonyada-yogun-kar-yagisi-nedeniyle-200den-fazla-ucus-iptal-edildi/",
         "reason": "missing_image"
       }
     ]
