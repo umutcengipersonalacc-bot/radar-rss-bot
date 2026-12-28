@@ -7,7 +7,11 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/ctp-56-yasinda-ctpnin-kurulus-yil-donumu-resepsiyonla-kutlandi/",
+        "url": "https://www.havadiskibris.com/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/ercan-iskele-ana-yolunda-kaza-biri-agir-uc-yarali/",
         "reason": "missing_image"
       },
       {
