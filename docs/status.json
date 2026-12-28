@@ -7,32 +7,8 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ercan-iskele-ana-yolunda-kaza-biri-agir-uc-yarali/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ortak-vizyondan-aciklama-yeni-hukumet-cesur-adimlar-atsin-destege-haziriz/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/cin-2-bin-300-yillik-el-yazmalarinin-son-cildini-abdden-geri-aldi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/ukrayna-rusya-bu-hafta-1750den-fazla-iha-yaklasik-1000-gudumlu-bomba-ve-87-fuzeyle-saldirdi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi/",
-        "reason": "missing_image"
-      },
-      {
-        "url": "https://www.havadiskibris.com/iran-hurmuz-bogazinda-2-petrol-tankeri-deniz-mayinina-carparak-patladi/",
-        "reason": "missing_image"
+        "url": "https://www.havadiskibris.com/dagyolunda-sis-uyarisi/",
+        "reason": "short_or_missing_full_text"
       }
     ]
   },
