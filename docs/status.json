@@ -7,7 +7,11 @@
     "items": 60,
     "failed": [
       {
-        "url": "https://www.havadiskibris.com/erhurman-sabahattin-ismailin-tutuklanmasiyla-ilgili-gelismeleri-yakindan-takip-ediyoruz/",
+        "url": "https://www.havadiskibris.com/egitim-bakani-barcin-ilk-gorusmesini-ktosle-yapti-sorunlar-beklemez/",
+        "reason": "missing_image"
+      },
+      {
+        "url": "https://www.havadiskibris.com/turkiye-msb-duyurdu-s-400ler-turkiyeden-ayrildi/",
         "reason": "short_or_missing_full_text"
       }
     ]
